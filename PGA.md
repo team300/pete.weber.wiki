@@ -3,6 +3,6 @@
 - ダスティン・ジョンソン
 - ザック・ジョンソン
 
-## Tournament
+## Tournaments
 - WGC Match Play
 - The Player's ChampionShip
